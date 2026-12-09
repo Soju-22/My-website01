@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เมนูรายการอาหาร - Strisrinan Food Court</title>
+  <style>
+    body {
+      font-family: 'Sarabun', sans-serif;
+      line-height: 1.6;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #fffdf9;
+      color: #333;
+    }
+    .page-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #2c3e50;
+      padding: 12px 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .page-nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      margin-right: 15px;
+    }
+    .page-nav a:hover {
+      color: #f39c12;
+    }
+    header {
+      text-align: center;
+      border-bottom: 2px solid #e67e22;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      color: #d35400;
+      margin-bottom: 5px;
+    }
+    .category-nav {
+      text-align: center;
+      margin-bottom: 30px;
+      background-color: #fdf2e9;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #fae5d3;
+    }
+    .category-nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #d35400;
+      font-weight: bold;
+    }
+    .category-nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      background-color: #ffffff;
+      padding: 20px 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+      margin-bottom: 25px;
+    }
+    h2 {
+      color: #d35400;
+      border-left: 5px solid #e67e22;
+      padding-left: 12px;
+      margin-top: 0;
+    }
+    ol {
+      padding-left: 20px;
+    }
+    ol li {
+      margin-bottom: 16px;
+    }
+    .menu-name {
+      font-size: 1.1em;
+      color: #2c3e50;
+    }
+    .desc {
+      margin: 4px 0 0 0;
+      color: #555;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 15px;
+      border-top: 1px solid #ddd;
+      text-align: center;
+      color: #666;
+    }
+    footer a {
+      color: #d35400;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- แถบเชื่อมโยงระหว่างไฟล์ในเว็บไซต์ (Internal Links) -->
+  <div class="page-nav">
+    <div>
+      <a href="index.html">หน้าหลัก</a>
+      <a href="menu.html"><u>เมนูอาหาร</u></a>
+    </div>
+    <small style="color: #bdc3c7;">Strisrinan Food Court</small>
+  </div>
+
+  <header>
+    <h1>Strisrinan Food Court</h1>
+    <p><u>เมนูรายการอาหาร</u></p>
+  </header>
+
+  <!-- ลิงก์ข้ามไปยังหมวดหมู่ภายในหน้าเดียวกัน -->
+  <nav class="category-nav">
+    <a href="#savory">หมวดอาหารคาว</a> |
+    <a href="#dessert">หมวดอาหารหวาน</a> |
+    <a href="#drinks">หมวดเครื่องดื่ม</a> |
+    <a href="#snacks">หมวดอื่น ๆ</a>
+  </nav>
+
+  <main>
+    <!-- 1. หมวดอาหารคาว -->
+    <section id="savory">
+      <h2>หมวดอาหารคาว</h2>
+      <ol>
+        <li>
+          <strong class="menu-name">ข้าวกะเพราไก่ไข่ดาว</strong>
+          <p class="desc"><i>เมนูยอดนิยมของคนไทย</i> ผัดกะเพราไก่สับกับพริกและใบกะเพราหอม ๆ รสเผ็ดกำลังดี เสิร์ฟพร้อมไข่ดาวกรอบด้านนอก ไข่แดงนุ่ม รับประทานคู่กับข้าวสวยร้อน ๆ</p>
+        </li>
+        <li>
+          <strong class="menu-name">ต้มยำกุ้งน้ำข้น</strong>
+          <p class="desc">ซุปไทยรสจัดจ้าน หอมกลิ่นสมุนไพร เช่น ตะไคร้ ใบมะกรูด และข่า ใส่กุ้งสดตัวโต น้ำซุปเปรี้ยว เผ็ด มัน กลมกล่อม เหมาะทานคู่กับข้าวสวย</p>
+        </li>
+        <li>
+          <strong class="menu-name">ผัดไทยกุ้งสด</strong>
+          <p class="desc">เส้นจันท์ผัดกับซอสผัดไทยสูตรดั้งเดิม ใส่กุ้งสด เต้าหู้ ไข่ และถั่วงอก โรยหน้าด้วยถั่วลิสงคั่วและมะนาว ให้รสชาติหวาน เปรี้ยว เค็ม กลมกล่อม</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 2. หมวดอาหารหวาน -->
+    <section id="dessert">
+      <h2>หมวดอาหารหวาน</h2>
+      <ol>
+        <li>
+          <strong class="menu-name">ข้าวเหนียวมะม่วง</strong>
+          <p class="desc">ของหวานไทยยอดนิยม ข้าวเหนียวมูนกะทิหอมมัน เสิร์ฟคู่กับมะม่วงสุกหวานฉ่ำ ราดด้วยน้ำกะทิข้นเล็กน้อย เพิ่มความอร่อยลงตัว</p>
+        </li>
+        <li>
+          <strong class="menu-name">บัวลอยไข่หวาน</strong>
+          <p class="desc">แป้งบัวลอยเนื้อนุ่มลอยในน้ำกะทิหอมหวาน ใส่ไข่หวานเพิ่มความมันและความอิ่ม เหมาะเป็นของหวานหลังมื้ออาหาร</p>
+        </li>
+        <li>
+          <strong class="menu-name">เค้กช็อกโกแลต</strong>
+          <p class="desc">เค้กเนื้อนุ่มรสช็อกโกแลตเข้มข้น ราดด้วยซอสช็อกโกแลตด้านบน เหมาะสำหรับคนรักของหวานและทานคู่กับเครื่องดื่มร้อนหรือเย็น</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 3. หมวดเครื่องดื่ม -->
+    <section id="drinks">
+      <h2>หมวดเครื่องดื่ม</h2>
+      <ol>
+        <li>
+          <strong class="menu-name">ชาไทยเย็น</strong>
+          <p class="desc">ชาไทยเข้มข้นผสมกับนมสดและนมข้นหวาน ให้รสหวานมัน หอมกลิ่นชา ดื่มแล้วสดชื่น เหมาะกับทุกช่วงเวลา</p>
+        </li>
+        <li>
+          <strong class="menu-name">น้ำส้มคั้นสด</strong>
+          <p class="desc"><b>น้ำส้มแท้ 100%</b> คั้นสดใหม่ ไม่เติมน้ำตาล ให้รสเปรี้ยวหวานตามธรรมชาติ อุดมไปด้วยวิตามินซี ดีต่อสุขภาพ</p>
+        </li>
+        <li>
+          <strong class="menu-name">กาแฟลาเต้</strong>
+          <p class="desc">กาแฟเอสเปรสโซผสมนมสดร้อนหรือเย็น ให้รสนุ่มละมุน กลิ่นกาแฟหอม เหมาะสำหรับผู้ที่ชอบกาแฟรสไม่เข้มเกินไป</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 4. หมวดอื่น ๆ -->
+    <section id="snacks">
+      <h2>หมวดอื่น ๆ (อาหารว่าง / ของทานเล่น)</h2>
+      <ol>
+        <li>
+          <strong class="menu-name">ปอเปี๊ยะทอด</strong>
+          <p class="desc">แป้งปอเปี๊ยะห่อไส้ผักและวุ้นเส้น ทอดจนเหลืองกรอบ เสิร์ฟพร้อมน้ำจิ้มหวาน เหมาะเป็นอาหารว่างหรือของทานเล่น</p>
+        </li>
+        <li>
+          <strong class="menu-name">เฟรนช์ฟรายส์</strong>
+          <p class="desc">มันฝรั่งแท่งทอดกรอบนอกนุ่มใน โรยเกลือเล็กน้อย รับประทานคู่กับซอสมะเขือเทศหรือมายองเนส</p>
+        </li>
+        <li>
+          <strong class="menu-name">ผลไม้รวมตามฤดูกาล</strong>
+          <p class="desc">รวมผลไม้สด เช่น แตงโม สับปะรด แอปเปิล หรือองุ่น ให้รสหวานสดชื่น ช่วยตัดเลี่ยนและดีต่อสุขภาพ</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <a href="#top">กลับขึ้นด้านบน</a> 
+    </p>
+  </footer>
+
+</body>
+</html>
